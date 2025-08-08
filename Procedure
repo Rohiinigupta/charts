@@ -1,0 +1,15 @@
+How to run in VS Code
+Save this as sales_analysis.py
+Place your CSV (e.g., sales_data.csv) in the same folder
+Open the folder in VS Code
+Open a terminal in VS Code (`Ctrl + ``)
+Install dependencies:
+pip install pandas matplotlib
+
+Run the script:
+python sales_analysis.py
+
+Check the terminal output for data insights
+
+See generated charts as PNG files in the folder
+
